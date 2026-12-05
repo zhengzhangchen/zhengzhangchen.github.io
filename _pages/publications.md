@@ -9,7 +9,14 @@ author_profile: true
 
 
 <h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers: </font> </h3>
-<p><sup>*</sup> indicates equal contribution. <u>underline</u> indicates interns/students I have advised, and I am the corresponding author.</p>
+{% if site.data.scholar %}
+<div style="display:flex; flex-wrap:wrap; gap:2rem; margin:1rem 0 0.3rem;">
+  <div><strong>{{ site.data.scholar.citations }}</strong><br>Total Citations</div>
+  <div><strong>{{ site.data.scholar.h_index }}</strong><br>h-index</div>
+  <div><strong>{{ site.data.scholar.i10_index }}</strong><br>i10-index</div>
+</div>
+<p style="font-size:0.8em; color:#666;">Source: <a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ&amp;hl=en">Google Scholar</a> | Last changed: {{ site.data.scholar.updated }}</p>
+{% endif %}
 
 
 1. <strong>[NeurIPS'26]</strong>
