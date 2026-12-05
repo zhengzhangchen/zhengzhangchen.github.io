@@ -10,6 +10,8 @@ author_profile: true
 
 <h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers: </font> </h3>
 <p><sup>*</sup> indicates equal contribution. <u>underline</u> indicates interns/students I have advised, and I am the corresponding author.</p>
+
+
 1. <strong>[NeurIPS'26]</strong>
 <a href="https://zhengzhangchen.github.io/publication/HierFlow.pdf" target="_blank" rel="nofollow">
 HierFlow: Hierarchical Coupled Dual-Space Search for Automatic Agentic Workflow Generation</a>. <br>
@@ -20,7 +22,7 @@ In Proceedings of the 40th Annual Conference on Neural Information Processing Sy
 <a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow">
 LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis</a>. <br>
 <u>Lecheng Zheng</u><sup>*</sup>, <b>Zhengzhang Chen</b><sup>*</sup>, Dongjie Wang<sup>*</sup>, Chengyuan Deng<sup>*</sup>, Reon Matsuoka, and Haifeng Chen. <br>
-In Proceedings of the 35th ACM International Conference on Information and Knowledge Management, 2026.
+In Proceedings of the 35th ACM International Conference on Information and Knowledge Management, 2026. <span style="color:#D3123B">Oral Presentation</span>.
 
 3. <strong>[WWW'26]</strong>
 <a href="https://zhengzhangchen.github.io/publication/Learning%20to%20Route.pdf" target="_blank" rel="nofollow">
@@ -31,13 +33,13 @@ In Proceedings of the ACM Web Conference 2026, 2026.
 
 3. <strong>[ACL'26]</strong>
 <a href="https://zhengzhangchen.github.io/publication/443_Representation_Interventio.pdf" target="_blank" rel="nofollow">
-Representation Interventions Enable Lifelong Unstructured Knowledge Control</a>. <br>
+Representation Interventions Enable Lifelong Knowledge Memory Control in LLMs</a>. <br>
 <u>Xuyuan Liu</u>, Shengyu Chen, Xinshuai Dong, Yanchi Liu, Xujiang Zhao, Haoyu Wang, Yujun Yan, Haifeng Chen, and <b>Zhengzhang Chen</b>. <br>
 In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, 2026.
 
 4. <strong>[ACL'26]</strong>
 <a href="https://zhengzhangchen.github.io/publication/1765_LOKA_Conflict_Aware_LLM_K.pdf" target="_blank" rel="nofollow">
-LOKA: Conflict-Aware LLM Knowledge Update with Memory-Adaptive Knowledge Codebook</a>. <br>
+LOKA: Conflict-Aware LLM Knowledge Update with Adaptive Knowledge Memory</a>. <br>
 <u>Binchi Zhang</u>, <b>Zhengzhang Chen</b>, Zaiyi Zheng, Jundong Li, Haifeng Chen. <br>
 In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, 2026.
 
@@ -53,16 +55,16 @@ Uncertainty-Aware Test-Time Search for Optimization Problem Solving</a>. <br>
 Linlin Yu, Xujiang Zhao, Dong Li, Yanchi Liu, Wei Cheng, <b>Zhengzhang Chen</b>, Chen Zhao, Feng Chen, Haifeng Chen. <br>
 In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, 2026.
 
-1. <strong>[EACL'26]</strong>
+1. <strong>[EACL'26 Findings]</strong>
 <a href="https://zhengzhangchen.github.io/publication/1294_Decoding_Time_Series_with.pdf" target="_blank" rel="nofollow">
 Decoding Time Series with LLMs: A Multi-Agent Framework for Cross-Domain Annotation</a>. <br> <u>Minhua Lin</u>, <b>Zhengzhang Chen</b>, Yanchi Liu, Xujiang Zhao, Zongyu Wu, Junxiang Wang, Xiang Zhang, Suhang Wang, and Haifeng Chen. <br>
-In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics, 2026.
+In Findings of the Association for Computational Linguistics: EACL 2026.
 
 
-2. <strong>[EACL'26]</strong>
+2. <strong>[EACL'26 Findings]</strong>
 <a href="https://zhengzhangchen.github.io/publication/619_Multi_Agent_Procedural_Gra.pdf" target="_blank" rel="nofollow">
 Multi-Agent Procedural Graph Extraction with Structural and Logical Refinement</a>. <br> Wangyang Ying, Yanchi Liu, Xujiang Zhao, Wei Cheng, <b>Zhengzhang Chen</b>, Wenchao Yu, Yanjie Fu, and Haifeng Chen. <br>
-In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics, 2026.
+In Findings of the Association for Computational Linguistics: EACL 2026.
 
 
 5. <strong>[AAAI'26]</strong>
@@ -88,7 +90,7 @@ In Proceedings of the 34th ACM International Conference on Information and Knowl
 SolverLLM: Leveraging Test-Time Scaling for Optimization Problems via LLM-Guided Search</a>. <br> Dong Li, Xujiang Zhao, Linlin Yu, Yanchi Liu, Wei Cheng, <b>Zhengzhang Chen</b>, Zhong Chen, Feng Chen, Chen Zhao, and Haifeng Chen. <br>
 In Proceedings of the Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025.
 
-1. <strong>[ACM Computing Surveys'25]</strong> <a href="https://zhengzhangchen.github.io/publication/Domain%20Specialization%20as%20the%20Key%20to%20Make%20Large%20Language%20Models%20Disruptive%20Survey.pdf" target="_blank" rel="nofollow">Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey</a>. <br> C. Ling, X. Zhao, J. Lu, C. Deng, C. Zheng, J. Wang, T. Chowdhury, Y. Li, H. Cui, X. Zhang, T. Zhao, A. Panalkar, W. Cheng, H. Wang, Y. Liu,  <b>Zhengzhang Chen</b>, H. Chen, C. White, Q. Gu, C. Yang, L. Zhao. <br> ACM Computing Surveys, 2025.
+1. <strong>[ACM Computing Surveys'26]</strong> <a href="https://zhengzhangchen.github.io/publication/Domain%20Specialization%20as%20the%20Key%20to%20Make%20Large%20Language%20Models%20Disruptive%20Survey.pdf" target="_blank" rel="nofollow">Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey</a>. <br> C. Ling, X. Zhao, J. Lu, C. Deng, C. Zheng, J. Wang, T. Chowdhury, Y. Li, H. Cui, X. Zhang, T. Zhao, A. Panalkar, W. Cheng, H. Wang, Y. Liu,  <b>Zhengzhang Chen</b>, H. Chen, C. White, Q. Gu, C. Yang, L. Zhao. <br> ACM Computing Surveys, 58(3), Article 79, 2026.
 
 2. <strong>[ACL'25]</strong> <a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow"> Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery</a>. <br> <u>ChengAo Shen</u>, <b>Zhengzhang Chen</b>, Dongsheng Luo, Dongkuan Xu, Haifeng Chen, and Jingchao Ni. <br> In Proceedings of The 63rd Annual Meeting of the Association for Computational Linguistics, 2025. (ACL Findings). <br> [<a href="https://github.com/zhengzhangchen/LLMCausalDiscovery" target="_blank" rel="nofollow">Code</a>]
 
