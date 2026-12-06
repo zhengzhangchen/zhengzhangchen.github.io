@@ -8,16 +8,24 @@ author_profile: true
 <meta name="description" content="Welcome :). Explore Zhengzhang Chen's research on AI and machine learning. Connect and learn more about my journey. ">
 
 		
-<h2> Research Interests </h2>
-<p>My research lies at the intersection of machine learning, network science, AI security, and LLM. Generally speaking, I am interested in developing machine learning and data mining algorithms to uncover actionable insights from complex, dynamic systems and large-scale, networked data in real-world applications. Particularly, I am interested in the following topics:
+<h2>Research Interests</h2>
+
+<p>My research focuses on developing intelligent systems that are secure,
+robust, and adaptive to complex, dynamic environments. I develop machine
+learning and data mining methods that combine reasoning, knowledge adaptation,
+causal inference, and learning from complex data to support reliable
+decision-making in real-world applications. My primary research interests
+include:</p>
+
 <ul>
-  <li>Network Analytics</li>
-  <li>Anomaly Detection</li>
-  <li>Causal AI</li>
-  <li>Explainable Machine Learning</li>
   <li>Agentic AI and LLM Reasoning</li>
+  <li>Trustworthy AI, AI Safety, and Governance</li>
+  <li>Causal AI and Explainable Machine Learning</li>
+  <li>Graph AI and Dynamic Network Analysis</li>
+  <li>Anomaly Detection and Multimodal Learning</li>
+  <li>AI for Cybersecurity and Intelligent Operations</li>
 </ul>
-</p>
+
 
 <h2> Projects</h2>
 
@@ -57,10 +65,10 @@ author_profile: true
 <p>Besides application in enterprise LLM systems, our techniques can offer “Intelligent Knowledge Control” as a service for a wide range of applications, including healthcare, finance, cybersecurity, education, and government services.</p>
 
 <p><b><span style="color:#0000FF">Representative Papers</span></b>:
-  [<a href="https://zhengzhangchen.github.io/publication/1765_LOKA_Conflict_Aware_LLM_K.pdf" target="_blank" rel="nofollow">LOKA</a>]
-  [<a href="https://zhengzhangchen.github.io/publication/443_Representation_Interventio.pdf" target="_blank" rel="nofollow">RILKE</a>]
-  [<a href="https://zhengzhangchen.github.io/publication/1294_Decoding_Time_Series_with.pdf" target="_blank" rel="nofollow">TESSA</a>]
-  [<a href="https://zhengzhangchen.github.io/publication/1779_Mind_the_Gap_in_Cultural_.pdf" target="_blank" rel="nofollow">CultureManager</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/1765_LOKA_Conflict_Aware_LLM_K.pdf" target="_blank" rel="nofollow">LOKA @ ACL'26</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/443_Representation_Interventio.pdf" target="_blank" rel="nofollow">RILKE @ ACL'26</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/1294_Decoding_Time_Series_with.pdf" target="_blank" rel="nofollow">TESSA @ EACL'26 (Findings)</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/1779_Mind_the_Gap_in_Cultural_.pdf" target="_blank" rel="nofollow">CultureManager @ ACL'26</a>]
 </p>
 
     </div>
@@ -95,12 +103,13 @@ author_profile: true
 <p>Besides application in AIOps, our techniques can offer “Intelligent operation and maintenance” as a service for a wide range of applications, including industrial preventive maintenance, healthcare, cyber security, automobile, and smart factories.</p>
 
 <p><b><span style="color:#0000FF">Representative Papers</span></b>:
-  [<a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow">MATMCD</a>] 
+  [<a href="https://zhengzhangchen.github.io/publication/AAAI_2026_Multi-Agent%20Reinforcement%20Learning%20for%20Incremental%20DAG%20Discovery.pdf" target="_blank" rel="nofollow">MARLIN @ AAAI'26</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow">MATMCD @ ACL'25 (Findings)</a>] 
   [<a href="https://zhengzhangchen.github.io/publication/MULAN_WWW24.pdf" target="_blank" rel="nofollow">MULAN @ WWW'24</a>] 
   [<a href="https://zhengzhangchen.github.io/publication/REASON_KDD23.pdf" target="_blank" rel="nofollow">REASON @ KDD'23</a>] 
   [<a href="https://zhengzhangchen.github.io/publication/CORAL_KDD23.pdf" target="_blank" rel="nofollow">CORAL @ KDD'23</a>]
   [<a href="https://zhengzhangchen.github.io/publication/OC4Seq_KDD21.pdf" target="_blank" rel="nofollow">OC4Seq @ KDD'21</a>]
-  [<a href="https://zhengzhangchen.github.io/publication/lemma.pdf" target="_blank" rel="nofollow">LEMMA</a>]
+  [<a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow">LEMMA-RCA @ CIKM'26</a>]
 </p>
 
   <p><b><span style="color:#0000FF">Award</span></b>: Won the NEC Business Award 2024. </p> 
@@ -159,11 +168,12 @@ author_profile: true
     </section>
 </div>
 
-<p><b><span style="color:#0000FF">Representative Papers</span></b>: 
-[<a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow">MATMCD</a>] 
-[<a href="https://zhengzhangchen.github.io/publication/MULAN_WWW24.pdf" target="_blank" rel="nofollow">MULAN</a>] 
+<p><b><span style="color:#0000FF">Representative Papers</span></b>:
+  [<a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow">LEMMA-RCA @ CIKM'26</a>] 
+[<a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow">MATMCD @ ACL'25 (Findings)</a>] 
+[<a href="https://zhengzhangchen.github.io/publication/MULAN_WWW24.pdf" target="_blank" rel="nofollow">MULAN @ WWW'24</a>] 
 [<a href="https://arxiv.org/pdf/2410.10021" target="_blank" rel="nofollow">OCEAN</a>] 
-[<a href="https://arxiv.org/pdf/2410.17462" target="_blank" rel="nofollow">TESSA</a>]	
+[<a href="https://zhengzhangchen.github.io/publication/1294_Decoding_Time_Series_with.pdf" target="_blank" rel="nofollow">TESSA @ EACL'26 (Findings)</a>]	
  </p> 
 
 
@@ -318,4 +328,6 @@ author_profile: true
   [<a href="https://zhengzhangchen.github.io/publication/AutoCorrection_SDM13.pdf" target="_blank" rel="nofollow">SDM'13</a>] 
   [<a href="https://zhengzhangchen.github.io/publication/Hurricane_IJCAI11.pdf" target="_blank" rel="nofollow">IJCAI'11</a>] 
 </p>
+
+
 
