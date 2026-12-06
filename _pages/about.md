@@ -72,19 +72,6 @@ He has published over 100 peer-reviewed papers in leading academic venues, inclu
 
 <div class="news-box">
   <ul class="news-list">
-  <li class="news-item">
-    <span class="news-date">2026</span>
-    Our paper <a href="https://zhengzhangchen.github.io/publication/HierFlow.pdf" target="_blank" rel="nofollow">HierFlow</a> was accepted at <strong>NeurIPS 2026</strong>.
-  </li>
-  <li class="news-item">
-    <span class="news-date">2026</span>
-    Our paper <a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow">LEMMA-RCA</a> was accepted at <strong>CIKM 2026</strong>.
-  </li>
-  <li class="news-item">
-    <span class="news-date">2026</span>
-    Our paper <a href="https://zhengzhangchen.github.io/publication/Learning%20to%20Route.pdf" target="_blank" rel="nofollow">Learning to Route</a> was accepted at <strong>WWW 2026</strong>.
-  </li>
-
 
   <li class="news-item">
       <span class="news-date">10/2026</span>
