@@ -1,4 +1,3 @@
-
 ---
 layout: archive
 title: "Selected Services and Awards"
