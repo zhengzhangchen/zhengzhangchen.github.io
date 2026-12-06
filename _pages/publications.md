@@ -9,6 +9,8 @@ author_profile: true
 
 
 <h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers: </font> </h3>
+
+<!--
 <p style="font-size: 16px; margin: 15px 0;">
   <strong>Google Scholar Metrics:</strong>
   Citations: <b>6722</b> &nbsp;|&nbsp;
@@ -18,6 +20,7 @@ author_profile: true
     (as of December 2026)
   </span>
 </p>
+-->
 
 
 1. <strong>[NeurIPS'26]</strong>
