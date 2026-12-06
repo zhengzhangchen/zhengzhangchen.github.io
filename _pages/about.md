@@ -43,7 +43,7 @@ He has published over 80 peer-reviewed research papers in major academic venues 
 -->
 
 <p>
-His research focuses on developing intelligent systems that are secure, robust, and adaptive to complex, dynamic environments. His primary research interests include graph AI, anomaly detection, causal AI, AI security, and agentic AI and LLM reasoning, with an emphasis on trustworthy AI, knowledge adaptation, causal reasoning, and intelligent decision-making. His work spans a wide range of real-world applications, including cybersecurity, IoT/OT systems, climate science, social media analytics, materials science, bioinformatics, and finance.
+His research focuses on developing intelligent systems that are secure, robust, and adaptive to complex, dynamic environments. His primary research interests include agentic AI and LLM reasoning, trustworthy AI and AI security, causal AI, graph AI, and anomaly detection, with an emphasis on knowledge adaptation, AI governance, causal reasoning, and intelligent decision-making. His work spans a wide range of real-world applications, including cybersecurity, IoT/OT systems, climate science, social media analytics, materials science, bioinformatics, and finance.
 </p>
 
 <!--
@@ -65,22 +65,35 @@ His research focuses on developing intelligent systems that are secure, robust, 
 -->
 
 <p>
-He has published over 100 peer-reviewed papers in leading academic venues, including CVPR, NeurIPS, ICLR, ACL, NAACL, KDD, AAAI, WWW, and IJCAI. His research has been featured in NSF News, DOE ASCR Discovery, NHK TV News, The Conversation, and esciencenews. His research has also resulted in over 100 patent filings, including 58 granted patents. He has served as a Senior Area Chair for NeurIPS and ICML, and as an Area Chair or Senior Program Committee member for ICLR, KDD, AAAI, IJCAI, WSDM, CIKM, PAKDD, and ACML. He also serves as an Action Editor for <i> Transactions on Machine Learning Research (TMLR)</i>.
+He has published over 100 peer-reviewed papers in leading academic venues, including CVPR, NeurIPS, ICLR, ACL, NAACL, KDD, AAAI, WWW, and IJCAI. His research has been featured in NSF News, DOE ASCR Discovery, NHK TV News, The Conversation, and esciencenews. His research has also resulted in over 100 patent filings, including 58 granted patents (45 U.S. patents and 13 Japanese patents), with numerous additional applications pending. He has served as a Senior Area Chair for NeurIPS and ICML, and as an Area Chair or Senior Program Committee member for ICLR, KDD, AAAI, IJCAI, WSDM, CIKM, PAKDD, and ACML. He also serves as an Action Editor for <i> Transactions on Machine Learning Research (TMLR)</i>.
 </p>
 
 <h2>News</h2>
 
 <div class="news-box">
   <ul class="news-list">
+  <li class="news-item">
+    <span class="news-date">2026</span>
+    Our paper <a href="https://zhengzhangchen.github.io/publication/HierFlow.pdf" target="_blank" rel="nofollow">HierFlow</a> was accepted at <strong>NeurIPS 2026</strong>.
+  </li>
+  <li class="news-item">
+    <span class="news-date">2026</span>
+    Our paper <a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow">LEMMA-RCA</a> was accepted at <strong>CIKM 2026</strong>.
+  </li>
+  <li class="news-item">
+    <span class="news-date">2026</span>
+    Our paper <a href="https://zhengzhangchen.github.io/publication/Learning%20to%20Route.pdf" target="_blank" rel="nofollow">Learning to Route</a> was accepted at <strong>WWW 2026</strong>.
+  </li>
+
 
   <li class="news-item">
       <span class="news-date">10/2026</span>
-      Invited to serve as an Senior Area Chair for <strong>ICML 2027</strong>.
+      Invited to serve as a Senior Area Chair for <strong>ICML 2027</strong>.
   </li>
 
     <li class="news-item">
       <span class="news-date">09/2026</span>
-      Invited to serve as an Area Chair for <strong>ICIR 2027</strong>.
+      Invited to serve as an Area Chair for <strong>ICLR 2027</strong>.
   </li>
 
  <li class="news-item">
@@ -95,7 +108,7 @@ He has published over 100 peer-reviewed papers in leading academic venues, inclu
 
   <li class="news-item">
       <span class="news-date">04/2026</span>
-   Four of our papers got accepted by <strong>ACL 2026 Main</strong>.
+   Four of our papers were accepted at <strong>ACL 2026 Main</strong>.
     </li>
 
   <li class="news-item">
@@ -107,7 +120,7 @@ He has published over 100 peer-reviewed papers in leading academic venues, inclu
 
    <li class="news-item">
       <span class="news-date">03/2026</span>
-      Invited to serve as an Senior Area Chair for <strong>NeurIPS 2026</strong>.
+      Invited to serve as a Senior Area Chair for <strong>NeurIPS 2026</strong>.
     </li>
 
     
@@ -123,7 +136,7 @@ He has published over 100 peer-reviewed papers in leading academic venues, inclu
 
    <li class="news-item">
       <span class="news-date">01/2026</span>
-     Two of our papers got accepted by <strong>ECAL 2026</strong>.
+     Two of our papers were accepted at <strong>EACL 2026 (Findings)</strong>.
     </li>
 
   <li class="news-item">
@@ -133,7 +146,7 @@ Our paper
    target="_blank" rel="nofollow">
   "MARLIN: Multi-Agent Reinforcement Learning for Incremental DAG Discovery"
 </a>
-got accepted by <strong>AAAI 2026</strong>.
+was accepted at <strong>AAAI 2026</strong>.
 </li>
 
 <li class="news-item">
@@ -148,7 +161,7 @@ Our paper
    target="_blank" rel="nofollow">
   "SolverLLM: Leveraging Test-Time Scaling for Optimization Problem via LLM-Guided Search"
 </a>
-got accepted by <strong>NeurIPS 2025</strong>.
+was accepted at <strong>NeurIPS 2025</strong>.
 </li>
 
   <li class="news-item">
@@ -158,7 +171,7 @@ Our paper
    target="_blank" rel="nofollow">
   "Correlation-aware Online Change Point Detection"
 </a>
-got accepted by <strong>CIKM 2025</strong>.
+was accepted at <strong>CIKM 2025</strong>.
 </li>
 
 <li class="news-item">
@@ -168,7 +181,7 @@ Our survey paper
    target="_blank" rel="nofollow">
   "Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey"
 </a>
-got accepted by <strong>ACM Computing Surveys</strong>.
+was accepted by <strong>ACM Computing Surveys</strong>.
 </li>
 
 <li class="news-item">
@@ -176,9 +189,9 @@ got accepted by <strong>ACM Computing Surveys</strong>.
 Our paper
 <a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf"
    target="_blank" rel="nofollow">
-  "Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery"
+  "Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery"
 </a>
-got accepted by <strong>ACL 2025</strong> (Findings).
+was accepted at <strong>ACL 2025</strong> (Findings).
 </li>
 
 <li class="news-item">
@@ -188,7 +201,7 @@ Our paper
    target="_blank" rel="nofollow">
   "Beyond the Permutation Symmetry of Transformers: The Role of Rotation for Model Fusion"
 </a>
-got accepted by <strong>ICML 2025</strong> as <strong>Spotlight</strong>.
+was accepted at <strong>ICML 2025</strong> as <strong>Spotlight</strong>.
 </li>
 
 <li class="news-item">
@@ -212,7 +225,7 @@ Our paper
 <a href="https://zhengzhangchen.github.io/publication/2025.naacl-long.545.pdf" target="_blank" rel="nofollow">
   "MixLLM: Dynamic Routing in Mixed Large Language Models"
 </a>
-got accepted by <strong>NAACL 2025</strong> (acceptance rate: <strong>22%</strong>).
+was accepted at <strong>NAACL 2025</strong> (acceptance rate: <strong>22%</strong>).
 </li>
 
 <li class="news-item">
@@ -260,7 +273,7 @@ Released
 
 <li class="news-item">
 <span class="news-date">05/2024</span>
-One paper got accepted by <strong>KDD 2024</strong>.
+One paper was accepted at <strong>KDD 2024</strong>.
 </li>
 
 <li class="news-item">
@@ -286,12 +299,12 @@ Invited to serve as an Area Chair for <strong>KDD 2024</strong>.
 
 <li class="news-item">
 <span class="news-date">01/2024</span>
-One paper got accepted by <strong>The Web Conference (WWW) 2024</strong>.
+One paper was accepted at <strong>The Web Conference (WWW) 2024</strong>.
 </li>
 
 <li class="news-item">
 <span class="news-date">09/2023</span>
-One paper got accepted by <strong>NeurIPS 2023</strong>.
+One paper was accepted at <strong>NeurIPS 2023</strong>.
 </li>
 
 <li class="news-item">
@@ -306,7 +319,7 @@ Invited to serve as an SPC for <strong>WSDM 2024</strong>.
 
 <li class="news-item">
 <span class="news-date">05/2023</span>
-Two papers got accepted by <strong>KDD 2023</strong>.
+Two papers were accepted at <strong>KDD 2023</strong>.
 </li>
 
   </ul>
@@ -319,18 +332,37 @@ Two papers got accepted by <strong>KDD 2023</strong>.
 
 <font size="3"><sup>☆</sup> indicates corresponding author</font>
 
-<h3>Agentic AI & LLM Reasoning</h3>
+<h3>Agentic AI &amp; LLM Reasoning</h3>
+
+<li><font size="3">
+<a href="https://zhengzhangchen.github.io/publication/HierFlow.pdf" target="_blank" rel="nofollow">HierFlow: Hierarchical Coupled Dual-Space Search for Automatic Agentic Workflow Generation</a>.
+Dong Li, Yanchi Liu, Xujiang Zhao, Wei Cheng, <b>Zhengzhang Chen</b>, Xintao Wu, Zhong Chen, Haifeng Chen, and Chen Zhao.
+NeurIPS 2026.
+</font></li>
+
+<li><font size="3">
+<a href="https://zhengzhangchen.github.io/publication/Learning%20to%20Route.pdf" target="_blank" rel="nofollow">Learning to Route: A Rule-Driven Agent Framework for Hybrid-Source Retrieval-Augmented Generation</a>.
+Haoyue Bai, Haoyu Wang, Shengyu Chen, <b>Zhengzhang Chen</b>, Lu-An Tang, Wei Cheng, Yanjie Fu, and Haifeng Chen.
+WWW 2026.
+</font></li>
+
+<li><font size="3">
+<a href="https://zhengzhangchen.github.io/publication/619_Multi_Agent_Procedural_Gra.pdf" target="_blank" rel="nofollow">Multi-Agent Procedural Graph Extraction with Structural and Logical Refinement</a>.
+Wangyang Ying, Yanchi Liu, Xujiang Zhao, Wei Cheng, <b>Zhengzhang Chen</b>, Wenchao Yu, Yanjie Fu, and Haifeng Chen.
+EACL 2026 (Findings).
+</font></li>
+
 
 <li><font size="3">
 <a href="https://zhengzhangchen.github.io/publication/443_Representation_Interventio.pdf" target="_blank" rel="nofollow">
-Representation Interventions Enable Lifelong Unstructured Knowledge Control</a>.
+Representation Interventions Enable Lifelong Knowledge Memory Control in LLMs</a>.
 Xuyuan Liu, Shengyu Chen, Xinshuai Dong, Yanchi Liu, Xujiang Zhao, Haoyu Wang, Yujun Yan, Haifeng Chen, and <b>Zhengzhang Chen<sup>☆</sup></b>.
 ACL 2026.
 </font></li>
 
 <li><font size="3">
 <a href="https://zhengzhangchen.github.io/publication/1765_LOKA_Conflict_Aware_LLM_K.pdf" target="_blank" rel="nofollow">
-LOKA: Conflict-Aware LLM Knowledge Update with Memory-Adaptive Knowledge Codebook</a>.
+LOKA: Conflict-Aware LLM Knowledge Update with Adaptive Knowledge Memory</a>.
 Binchi Zhang, <b>Zhengzhang Chen<sup>☆</sup></b>, Zaiyi Zheng, Jundong Li, and Haifeng Chen.
 ACL 2026.
 </font></li>
@@ -368,19 +400,26 @@ NAACL 2025.
 
 
 
-<h3>Causal Structure Learning & Root Cause Analysis & AIOps</h3> 
+<h3>Causal AI, Root Cause Analysis &amp; AIOps</h3>
+<li>  <font size="3"><a href="https://zhengzhangchen.github.io/publication/LEMMA-RCA.pdf" target="_blank" rel="nofollow"> LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis</a>. Lecheng Zheng, <b>Zhengzhang Chen<sup>☆</sup></b>, Dongjie Wang, Chengyuan Deng, Reon Matsuoka, and Haifeng Chen. CIKM 2026.</font> </li>  
+
+<li><font size="3">
+<a href="https://zhengzhangchen.github.io/publication/AAAI_2026_Multi-Agent%20Reinforcement%20Learning%20for%20Incremental%20DAG%20Discovery.pdf" target="_blank" rel="nofollow">MARLIN: Multi-Agent Reinforcement Learning for Incremental DAG Discovery</a>.
+Dong Li, <b>Zhengzhang Chen</b>, Xujiang Zhao, Linlin Yu, Zhong Chen, Yi He, Haifeng Chen, and Chen Zhao.
+AAAI 2026.
+</font></li>
+ 
 <li><font size="3">
 <a href="https://zhengzhangchen.github.io/publication/Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery.pdf" target="_blank" rel="nofollow">
-Exploring Multi-Modal Integration with Tool-Augmented LLM Agents for Precise Causal Discovery</a>.
+Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery</a>.
 ChengAo Shen, <b>Zhengzhang Chen<sup>☆</sup></b>, Dongsheng Luo, Dongkuan Xu, Haifeng Chen, and Jingchao Ni.
 ACL 2025 (Findings).
 </font></li>
 <li>  <font size="3"><a href="https://zhengzhangchen.github.io/publication/MULAN_WWW24.pdf" target="_blank" rel="nofollow"> MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems</a>. Lecheng Zheng, <b>Zhengzhang Chen<sup>☆</sup></b>, Jingrui He, and Haifeng Chen. WWW 2024. </font> </li>  
 <li>  <font size="3"><a href="https://zhengzhangchen.github.io/publication/REASON_KDD23.pdf" target="_blank" rel="nofollow"> Interdependent Causal Networks for Root Cause Localization</a>. Dongjie Wang, <b>Zhengzhang Chen<sup>☆</sup></b>, Jingchao Ni, Liang Tong, Zheng Wang, Yanjie Fu, and Haifeng Chen. SIGKDD 2023.</font> </li> 
 <li>  <font size="3"><a href="https://zhengzhangchen.github.io/publication/CORAL_KDD23.pdf" target="_blank" rel="nofollow"> Incremental Causal Graph Learning for Online Root Cause Analysis</a>. Dongjie Wang, <b>Zhengzhang Chen<sup>☆</sup></b>, Yanjie Fu, Yanchi Liu, and Haifeng Chen. SIGKDD 2023.</font> </li>  
-<li>  <font size="3"><a href="https://zhengzhangchen.github.io/publication/lemma.pdf" target="_blank" rel="nofollow"> LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis</a>. Lecheng Zheng, <b>Zhengzhang Chen<sup>☆</sup></b>, Dongjie Wang, Chengyuan Deng, Reon Matsuoka, and Haifeng Chen. Arxiv 2024.</font> </li>  
 
-<h3> AI for Security & Security for AI</h3> 
+<h3>AI Safety, Trustworthy AI &amp; Cybersecurity</h3> 
 <li> <font size="3"><a href="https://zhengzhangchen.github.io/publication/AutoAD_2022.pdf" target="_blank" rel="nofollow"> Automated Anomaly Detection via Curiosity-Guided Search and Self-Imitation Learning</a>. Yuening Li, <b>Zhengzhang Chen<sup>☆</sup></b>, Daochen Zha, Kaixiong Zhou, Haifeng Jin, Haifeng Chen, and Xia Hu. TNNLS 2022.</font> </li> 
 <li><font size="3"> <a href="https://zhengzhangchen.github.io/publication/FACESEC_CVPR2021.pdf" target="_blank" rel="nofollow"> FACESEC: A Fine-grained Robustness Evaluation Framework for Face Recognition Systems</a>. Liang Tong, <b>Zhengzhang Chen<sup>☆</sup></b>, Jingchao Ni, Wei Cheng, Dongjin Song, Haifeng Chen, and Yevgeniy Vorobeychik. CVPR 2021.</font> </li>  
 <li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/OC4Seq_KDD21.pdf" target="_blank" rel="nofollow"> Multi-Scale One-Class Recurrent Neural Networks for Discrete Event Sequence Anomaly Detection</a>. Zhiwei Wang, <b>Zhengzhang Chen<sup>☆</sup></b>, Jingchao Ni, Hui Liu, Haifeng Chen, and Jiliang Tang. SIGKDD 2021.</font>  </li> 
@@ -392,7 +431,7 @@ ACL 2025 (Findings).
 <li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/POND_KDD24.pdf" target="_blank" rel="nofollow"> POND: Multi-Source Time Series Domain Adaptation with Information-Aware Prompt Tuning</a>. Junxiang Wang, Guangji Bai, Wei Cheng, <b>Zhengzhang Chen</b>, Liang Zhao, and Haifeng Chen. SIGKDD 2024.</font> </li>
 <li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/Gaussian_NeurIPS23.pdf" target="_blank" rel="nofollow">Hierarchical Gaussian Mixture based Task Generative Model for Robust Meta-Learning</a>. Yizhou Zhang, Jingchao Ni, Wei Cheng, <b>Zhengzhang Chen</b>, Liang Tong, Haifeng Chen, and Yan Liu. NeurIPS 2023.</font></li>
 <li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/DTS_KDD22.pdf" target="_blank" rel="nofollow"> Towards Learning Disentangled Representations for Time Series</a>. Yuening Li, <b>Zhengzhang Chen<sup>☆</sup></b>, Daochen Zha, Mengnan Du, Jingchao Ni, Denghui Zhang, Haifeng Chen, and Xia Hu. SIGKDD 2022.</font></li>
-<li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/Superclass_ICLR22.pdf" target="_blank" rel="nofollow"> Superclass-Conditional Gaussian Mixture Model for Learning Fine-Grained Embeddings]</a>. Jingchao Ni, Wei Cheng, <b>Zhengzhang Chen</b>, Takayoshi Asakura, Tomoya Soma, Sho Kato, and Haifeng Chen. ICLR 2022.</font></li>
+<li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/Superclass_ICLR22.pdf" target="_blank" rel="nofollow"> Superclass-Conditional Gaussian Mixture Model for Learning Fine-Grained Embeddings</a>. Jingchao Ni, Wei Cheng, <b>Zhengzhang Chen</b>, Takayoshi Asakura, Tomoya Soma, Sho Kato, and Haifeng Chen. ICLR 2022.</font></li>
 <li> <font size="3"> <a href="https://zhengzhangchen.github.io/publication/TINET_KDD.pdf" target="_blank" rel="nofollow"> TINET: Learning Invariant Networks via Knowledge Transfer</a>. Chen Luo, <b>Zhengzhang Chen<sup>☆</sup></b>, Lu-An Tang, Anshumali Shrivastava, Zhichun Li, Haifeng Chen, and Jieping Ye. SIGKDD 2018. </font></li>
 
 -----
