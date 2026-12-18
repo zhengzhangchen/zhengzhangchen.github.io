@@ -8,7 +8,7 @@ author_profile: true
 <meta name="description" content="Welcome :). Explore Zhengzhang Chen's publications on AI and machine learning. Connect and learn more about my journey. ">
 
 
-<h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers: </font> </h3>
+<h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers (<u>___</u>: student/intern I mentored; *: corresponding author).</font></h3>
 
 <!--
 <p style="font-size: 16px; margin: 15px 0;">
