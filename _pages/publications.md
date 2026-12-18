@@ -9,8 +9,7 @@ author_profile: true
 
 
 <h3><font size="3"><b>All my publications are available on my </b>&nbsp;[<a href="https://scholar.google.com/citations?user=2t7wQ24AAAAJ" target="_blank" rel="nofollow">Google Scholar</a> | <a href="https://dblp.org/pid/14/3744.html" target="_blank" rel="nofollow">DBLP</a>]. Here are some selected papers: </font> </h3>
-<p><sup>*</sup> indicates equal contribution. <u>underline</u> indicates interns/students I have advised, and I am the corresponding author.</p>
-
+<p><sup>*</sup>: equal contribution; <u>underline</u>: students/interns I mentored, with me as corresponding author.</p>
 
 <!--
 <p style="font-size: 16px; margin: 15px 0;">
