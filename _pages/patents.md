@@ -10,7 +10,8 @@ author_profile: true
 
 
 
-
+1. US Patent 12,832,043: <a href="https://patents.google.com/patent/US20230376758A1/en" target="_blank" rel="nofollow">Multi-Modality Root Cause Localization Engine</a>.
+<strong>Z. Chen</strong>, Y. Chen, L. Tang, and H. Chen. Granted on 12/15/2026.
 
 1. US Patent 12,801,485: <a href="https://patents.google.com/patent/US20250094271A1/en" target="_blank" rel="nofollow">Log Representation Learning for Automated System Maintenance</a>.
 <strong>Z. Chen</strong>, L. Zheng, H. Chen, Y. Liu, X. Zhao, Y. Chen, and L. Tang. Granted on 11/17/2026.
